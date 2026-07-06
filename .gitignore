@@ -1,0 +1,4 @@
+.netlify/
+.npm-cache/
+.netlify-mcp-runner/
+~$*.docx
